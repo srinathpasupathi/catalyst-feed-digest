@@ -233,6 +233,15 @@ Values of `problem`:
 - You want to send a newsletter to other people. That needs consent and an unsubscribe link, and a product made for it such as [Zoho Campaigns](https://www.zoho.com/campaigns/).
 - You follow more than 50 feeds. The job would need to be split up.
 
+## Related examples
+
+- [catalyst-cron-heartbeat](https://github.com/srinathpasupathi/catalyst-cron-heartbeat): get an alert when a scheduled job did not run
+- [catalyst-scheduled-reports](https://github.com/srinathpasupathi/catalyst-scheduled-reports): email a daily or weekly report from a table, once per period
+- [catalyst-uptime-monitor](https://github.com/srinathpasupathi/catalyst-uptime-monitor): check sites on a schedule and show a status page
+- [catalyst-form-backend](https://github.com/srinathpasupathi/catalyst-form-backend): receive forms from a static site
+
+All examples, sorted by what you want to build: [catalyst-examples](https://github.com/srinathpasupathi/catalyst-examples).
+
 ## License
 
 MIT

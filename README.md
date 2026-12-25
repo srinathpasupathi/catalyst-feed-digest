@@ -216,7 +216,7 @@ Values of `problem`:
 - **Old SDK versions on Node 20.** `@zcatalyst/*` 1.x needs Node 22 or later. On Node 20, `npm install @zcatalyst/auth` without a version quietly installs 0.0.4. The versions here are pinned; keep them pinned.
 - **A forgotten Is Unique.** The job checks `item_key`, `digest_day` and `claim_key` at the start, and stops if one is not unique. It does not check `feed_url`: the same feed twice means its items twice.
 - **"Once" ends at the mail service.** The SDK repeats a request when the connection breaks. If that happens while it sends, the same email can arrive twice.
-- **A crashed run blocks the next ones for 16 minutes.** A job function can run for [15 minutes](https://docs.catalyst.zoho.com/en/serverless/help/functions/job-functions/), and the claim lasts a little longer than that.
+- **A crashed run blocks the next ones for 16 minutes.** A job function can run for [15 minutes](https://docs.catalyst.zoho.com/en/serverless/help/functions/job-functions/) by default, and the claim lasts a little longer than that.
 - **A conditional UPDATE is not a lock.** Use an insert into a unique column. All claims here do.
 - **`=` in ZCQL ignores upper and lower case, unique columns do not.** Feed IDs can differ only in case, so the table stores a hash of them.
 - **A deploy replaces the environment variables** with the ones in `catalyst-config.json`. Change them there, not only in the console.
@@ -232,6 +232,10 @@ Values of `problem`:
 - You need news within minutes. This is made for one digest a day.
 - You want to send a newsletter to other people. That needs consent and an unsubscribe link, and a product made for it such as [Zoho Campaigns](https://www.zoho.com/campaigns/).
 - You follow more than 50 feeds. The job would need to be split up.
+
+## Limits
+
+Limits of Catalyst itself that this repo mentions are defaults or what one test project showed, not fixed ceilings. Catalyst support can raise soft limits on request: write to support@zohocatalyst.com with your project, the limit and the number you need. See [Catalyst limits and how to raise them](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md).
 
 ## Related examples
 

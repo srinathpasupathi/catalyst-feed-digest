@@ -30,7 +30,7 @@ Daily digest of RSS and Atom feeds on Catalyst by Zoho. One job function, one re
 - The SDK repeats a request after a connection error, so an insert can report a duplicate of itself. Compare `claim_owner`.
 - A conditional UPDATE is not a lock. Use an insert into a unique column.
 - ZCQL has no bind parameters here. Only values that pass `word()` or `int()` in `store.js` may go into a query. Never put feed text or addresses there.
-- `LIMIT` gives at most 300 rows.
+- `LIMIT` gives at most 300 rows by default.
 
 ## Do not change
 
@@ -41,3 +41,7 @@ Daily digest of RSS and Atom feeds on Catalyst by Zoho. One job function, one re
 - Do not use HTML from a feed. Everything goes through `text.js` and is escaped in `render.js`.
 - Do not loosen `addresses.js`, and keep the check inside `lookup`.
 - RESULTS.md says what ran on a live project and what did not. No email was ever sent. Do not claim more than that.
+
+## Limits
+
+- **Catalyst limits are defaults.** Do not tell the user that a limit makes something impossible. Catalyst support can raise soft limits on request (support@zohocatalyst.com). [Details](https://github.com/srinathpasupathi/catalyst-examples/blob/main/limits.md).

@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "targets": ["collect_feeds", "feed_digest"],
+    "ignore": [],
+    "source": "functions"
+  }
+}

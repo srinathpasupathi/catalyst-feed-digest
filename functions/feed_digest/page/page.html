@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feed digest</title>
+<style>/*style*/</style>
+</head>
+<body>
+<header>
+  <h1>Feed digest</h1>
+  <button id="forget" type="button" class="plain" hidden>Forget my key</button>
+</header>
+<main>
+  <p id="notice" role="status"></p>
+  <form id="key-form" hidden>
+    <label>Key <input name="key" type="password" autocomplete="off" required></label>
+    <p class="small">It stays in this browser tab until you close it.</p>
+    <button>Open</button>
+  </form>
+  <div id="app" hidden>
+    <label id="choose" hidden>Day <select id="day"></select></label>
+    <iframe id="digest" title="The digest" sandbox="allow-popups allow-popups-to-escape-sandbox" hidden></iframe>
+    <details>
+      <summary>Feeds</summary>
+      <ul id="feeds"></ul>
+    </details>
+  </div>
+</main>
+<script>/*script*/</script>
+</body>
+</html>

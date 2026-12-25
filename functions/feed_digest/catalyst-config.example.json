@@ -1,0 +1,11 @@
+{
+  "deployment": {
+    "name": "feed_digest",
+    "stack": "node24",
+    "type": "advancedio",
+    "env_variables": {
+      "DIGEST_KEY_HASH": "put the hash from npm run key here"
+    }
+  },
+  "execution": { "main": "index.js" }
+}

@@ -1,0 +1,9 @@
+node_modules/
+.catalystrc
+.build/
+*.log
+.env
+# Have your email addresses and the hash of your key in them
+functions/collect_feeds/catalyst-config.json
+functions/feed_digest/catalyst-config.json
+REPO.json

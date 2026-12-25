@@ -1,0 +1,16 @@
+{
+  "deployment": {
+    "name": "collect_feeds",
+    "stack": "node24",
+    "type": "job",
+    "env_variables": {
+      "TIME_ZONE": "Europe/London",
+      "DIGEST_HOUR": "7",
+      "KEEP_DAYS": "90",
+      "SEND_EMAIL": "false",
+      "DIGEST_FROM": "sender-verified-in-catalyst@example.com",
+      "DIGEST_TO": "you@example.com"
+    }
+  },
+  "execution": { "main": "index.js" }
+}
